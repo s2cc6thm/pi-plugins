@@ -4,7 +4,7 @@
 
 > A read-only side channel for pi. A side chat that never enters the conversation.
 
-![btw 浮层](assets/overlay.png)
+![btw 浮层](btw-assets/overlay.png)
 
 ## 它解决什么问题
 
@@ -62,7 +62,7 @@ Windows 放到 `%USERPROFILE%\.pi\agent\extensions\btw.ts`。然后重启 pi，�
 
 ## 一次请求里到底有什么
 
-![请求流程](assets/flow.png)
+![请求流程](btw-assets/flow.png)
 
 | 字段 | 值 | 原因 |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ Windows 放到 `%USERPROFILE%\.pi\agent\extensions\btw.ts`。然后重启 pi，�
 
 ## 什么时候不该用它
 
-![和直接提问的对比](assets/compare.png)
+![和直接提问的对比](btw-assets/compare.png)
 
 - 需要模型接着动手（改文件、跑命令、查文档）：直接发消息。
 - 问到的东西要影响后续实现：写进对话，否则下一轮模型不知道。
