@@ -9,6 +9,10 @@
 | [`pi-quota`](pi-quota/README.md) | 页脚额度：OpenCode Go 的 5h/周/月窗口、DeepSeek 余额，右对齐显示在模型行下方 | `/quota` |
 | [`btw`](btw.md) | 侧信道问答：`/btw` 就当前会话追问，答案不进主对话，历史单独保存 | `/btw` |
 
+## 介绍文章
+
+<https://blog.sixone.top/pi-plugins>
+
 ## 安装
 
 ```bash
