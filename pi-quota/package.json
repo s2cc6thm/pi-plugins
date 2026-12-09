@@ -1,0 +1,12 @@
+{
+	"name": "pi-quota",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Pi 页脚额度显示：OpenCode Go 用量窗口与 DeepSeek 余额 + /quota 详情",
+	"pi": {
+		"extensions": [
+			"./index.ts"
+		]
+	}
+}

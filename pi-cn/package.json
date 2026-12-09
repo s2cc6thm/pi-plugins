@@ -1,0 +1,12 @@
+{
+	"name": "pi-cn",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Pi 界面汉化：运行期内存替换 + /language 双语切换 + 启动器自动注入",
+	"pi": {
+		"extensions": [
+			"./index.ts"
+		]
+	}
+}

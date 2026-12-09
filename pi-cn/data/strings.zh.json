@@ -1,0 +1,1803 @@
+{
+	"version": 1,
+	"generatedFrom": "temp/chunk-patched.js",
+	"generatedAt": "2026-12-09T07:48:43.493Z",
+	"count": 447,
+	"entries": [
+		{
+			"source": "  ${keyDisplayText(\"tui.select.confirm\")} to select · ${keyDisplayText(\"app.models.save\")} to set as default · ${keyDisplayText(\"tui.select.cancel\")} to cancel",
+			"zh": "  ${keyDisplayText(\"tui.select.confirm\")} 选择 · ${keyDisplayText(\"app.models.save\")} 设为默认 · ${keyDisplayText(\"tui.select.cancel\")} 取消"
+		},
+		{
+			"source": "  ${keyDisplayText(\"tui.select.confirm\")} to select · ${keyDisplayText(\"app.thinking.save\")} to set as default · ${keyDisplayText(\"tui.select.cancel\")} to cancel",
+			"zh": "  ${keyDisplayText(\"tui.select.confirm\")} 选择 · ${keyDisplayText(\"app.thinking.save\")} 设为默认 · ${keyDisplayText(\"tui.select.cancel\")} 取消"
+		},
+		{
+			"source": "  Model Name: ${selected.model.name}",
+			"zh": "模型名称：${selected.model.name}"
+		},
+		{
+			"source": "  No entries found",
+			"zh": "没有找到条目"
+		},
+		{
+			"source": "  No matching models",
+			"zh": "没有匹配的模型"
+		},
+		{
+			"source": "  No named sessions found. Press ${toggleKey} to show all.",
+			"zh": "未找到已命名的会话。按 ${toggleKey} 显示全部。"
+		},
+		{
+			"source": "  No sessions found",
+			"zh": "没有找到会话"
+		},
+		{
+			"source": "  No user messages found",
+			"zh": "未找到用户消息"
+		},
+		{
+			"source": "  Session Tree",
+			"zh": "会话树"
+		},
+		{
+			"source": "  Type to filter · ${keysHint}",
+			"zh": "  输入以筛选 · ${keysHint}"
+		},
+		{
+			"source": " · default",
+			"zh": "· 默认"
+		},
+		{
+			"source": " (${formatKeyText(cycleKeys.join(\"/\"),{capitalize:!0})} to cycle)",
+			"zh": " (${formatKeyText(cycleKeys.join(\"/\"),{capitalize:!0})} 切换)"
+		},
+		{
+			"source": " (auto)",
+			"zh": " （自动）"
+		},
+		{
+			"source": " (sub)",
+			"zh": " （订阅）"
+		},
+		{
+			"source": " [+label time]",
+			"zh": "[+标记时间]"
+		},
+		{
+			"source": " [all]",
+			"zh": "[全部]"
+		},
+		{
+			"source": " [labeled]",
+			"zh": "[已标记]"
+		},
+		{
+			"source": " [no-tools]",
+			"zh": "[无工具]"
+		},
+		{
+			"source": " [user]",
+			"zh": "[用户]"
+		},
+		{
+			"source": " • not configured",
+			"zh": "未配置"
+		},
+		{
+			"source": " ✓ configured",
+			"zh": "✓ 已配置"
+		},
+		{
+			"source": " default",
+			"zh": "默认"
+		},
+		{
+			"source": "?/${formatTokens(contextWindow)}${autoIndicator}",
+			"zh": "上下文 ?/${formatTokens(contextWindow)}${autoIndicator}"
+		},
+		{
+			"source": "(${keyText(\"app.interrupt\")} to cancel)",
+			"zh": "(${keyText(\"app.interrupt\")} 取消)"
+		},
+		{
+			"source": "[Image omitted: could not be converted to a supported inline image format.]",
+			"zh": "[图片已省略：无法转换为支持的内嵌图片格式。]"
+		},
+		{
+			"source": "[Image omitted: could not be resized below the inline image size limit.]",
+			"zh": "[图片已省略：无法压缩到内嵌图片大小上限以下。]"
+		},
+		{
+			"source": "<description>",
+			"zh": "描述"
+		},
+		{
+			"source": "<level>",
+			"zh": "级别"
+		},
+		{
+			"source": "<provider/model>",
+			"zh": "提供商/模型"
+		},
+		{
+			"source": "<provider>",
+			"zh": "提供商"
+		},
+		{
+			"source": "✓ New session started",
+			"zh": "✓ 新会话已开始"
+		},
+		{
+			"source": "${[...kb.getKeys(\"tui.select.confirm\"),\"space\"].join(\"/\")} to change · ${kb.getKeys(\"tui.select.cancel\").join(\"/\")} to cancel",
+			"zh": "${[...kb.getKeys(\"tui.select.confirm\"),\"space\"].join(\"/\")} 修改 · ${kb.getKeys(\"tui.select.cancel\").join(\"/\")} 取消"
+		},
+		{
+			"source": "${actionLabel}, but its default model \"${defaultModelId}\" is not available. Use /model to select a model.",
+			"zh": "${actionLabel}, but its default model \"${defaultModelId}\" is not available. Use /model 选择 a model."
+		},
+		{
+			"source": "${actionLabel}, but no default model is configured for provider \"${providerId}\". Use /model to select a model.",
+			"zh": "${actionLabel}, but no default model is configured for provider \"${providerId}\". Use /model 选择 a model."
+		},
+		{
+			"source": "${actionLabel}, but no models are available for that provider. Use /model to select a model.",
+			"zh": "${actionLabel}, but no models are available for that provider. Use /model 选择 a model."
+		},
+		{
+			"source": "${actionLabel}, but selecting its default model failed: ${errorMessage5}. Use /model to select a model.",
+			"zh": "${actionLabel}, but selecting its default model failed: ${errorMessage5}. Use /model 选择 a model."
+		},
+		{
+			"source": "${contextPercent}%/${formatTokens(contextWindow)}${autoIndicator}",
+			"zh": "上下文 ${contextPercent}%/${formatTokens(contextWindow)}${autoIndicator}"
+		},
+		{
+			"source": "${keyText(\"tui.input.submit\")} to save · ${keyText(\"tui.select.cancel\")} to cancel",
+			"zh": "${keyText(\"tui.input.submit\")} 保存 · ${keyText(\"tui.select.cancel\")} 取消"
+		},
+		{
+			"source": "${keyText(\"tui.select.confirm\")} to select · ${keyText(\"tui.select.cancel\")} to go back",
+			"zh": "${keyText(\"tui.select.confirm\")} 选择 · ${keyText(\"tui.select.cancel\")} 返回"
+		},
+		{
+			"source": "${modelName} • thinking off",
+			"zh": "${modelName} • 思考关闭"
+		},
+		{
+			"source": "1 min",
+			"zh": "1 分钟"
+		},
+		{
+			"source": "1 miss",
+			"zh": "1 次未命中"
+		},
+		{
+			"source": "1 time",
+			"zh": "1 次"
+		},
+		{
+			"source": "2 min",
+			"zh": "2 分钟"
+		},
+		{
+			"source": "30 sec",
+			"zh": "30 秒"
+		},
+		{
+			"source": "5 min",
+			"zh": "5 分钟"
+		},
+		{
+			"source": "A bash command is already running. Press ${keyText(\"app.interrupt\")} to cancel it first.",
+			"zh": "A bash command is already running. Press ${keyText(\"app.interrupt\")} 取消。"
+		},
+		{
+			"source": "Action when pressing Escape twice with empty editor",
+			"zh": "输入框为空时连按两次 Esc 的动作"
+		},
+		{
+			"source": "Already at this point",
+			"zh": "已在该位置"
+		},
+		{
+			"source": "Always trust",
+			"zh": "总是信任"
+		},
+		{
+			"source": "Anthropic extra usage",
+			"zh": "Anthropic 额外用量"
+		},
+		{
+			"source": "Anthropic subscription auth is active. Third-party harness usage draws from extra usage and is billed per token, not your Claude plan limits. Manage extra usage at https://claude.ai/settings/usage. Disable this warning in /settings.",
+			"zh": "Anthropic 订阅认证已启用。第三方工具用量从额外用量中扣除、按 token 计费，不计入你的 Claude 套餐额度。可在 https://claude.ai/settings/usage 管理额外用量。可在 /settings 中关闭此警告。"
+		},
+		{
+			"source": "Apply",
+			"zh": "应用"
+		},
+		{
+			"source": "assistant: ",
+			"zh": "助手："
+		},
+		{
+			"source": "Authentication failed",
+			"zh": "认证失败"
+		},
+		{
+			"source": "Authentication successful",
+			"zh": "认证成功"
+		},
+		{
+			"source": "Auto-compact",
+			"zh": "自动压缩"
+		},
+		{
+			"source": "Auto-compaction cancelled",
+			"zh": "自动压缩已取消"
+		},
+		{
+			"source": "Auto-resize images",
+			"zh": "自动缩放图片"
+		},
+		{
+			"source": "Autocomplete max items",
+			"zh": "自动补全条数"
+		},
+		{
+			"source": "Automatic Theme",
+			"zh": "自动主题"
+		},
+		{
+			"source": "Automatically compact context when it gets too large",
+			"zh": "上下文过大时自动压缩"
+		},
+		{
+			"source": "bash",
+			"zh": "运行命令"
+		},
+		{
+			"source": "Block images",
+			"zh": "屏蔽图片"
+		},
+		{
+			"source": "branch",
+			"zh": "分支",
+			"after": "label:"
+		},
+		{
+			"source": "Branch summarization cancelled",
+			"zh": "分支摘要已取消"
+		},
+		{
+			"source": "branch summary",
+			"zh": "分支摘要"
+		},
+		{
+			"source": "Branch summary",
+			"zh": "分支摘要"
+		},
+		{
+			"source": "Bug report",
+			"zh": "缺陷报告"
+		},
+		{
+			"source": "Bug report cancelled",
+			"zh": "缺陷报告已取消"
+		},
+		{
+			"source": "Cache miss",
+			"zh": "缓存未命中"
+		},
+		{
+			"source": "Cache miss after model switch",
+			"zh": "切换模型后缓存未命中"
+		},
+		{
+			"source": "Cache misses",
+			"zh": "缓存未命中"
+		},
+		{
+			"source": "Cache warming",
+			"zh": "缓存预热"
+		},
+		{
+			"source": "Cancel",
+			"zh": "取消"
+		},
+		{
+			"source": "Cancel or abort",
+			"zh": "取消或中断"
+		},
+		{
+			"source": "Cannot delete the currently active session",
+			"zh": "无法删除当前正在使用的会话"
+		},
+		{
+			"source": "CH${latestCacheHitRate.toFixed(1)}%",
+			"zh": "命中${latestCacheHitRate.toFixed(1)}%"
+		},
+		{
+			"source": "Change mode",
+			"zh": "切换模式"
+		},
+		{
+			"source": "Changelog:",
+			"zh": "更新日志："
+		},
+		{
+			"source": "Changelog: ",
+			"zh": "更新日志："
+		},
+		{
+			"source": "Choose themes for terminal light and dark appearance.",
+			"zh": "为终端浅色和深色外观选择主题。"
+		},
+		{
+			"source": "Clear all models",
+			"zh": "清空模型选择"
+		},
+		{
+			"source": "Clear editor",
+			"zh": "清空输入"
+		},
+		{
+			"source": "Clear empty rows when content shrinks (may cause flicker)",
+			"zh": "内容变短时清除空行（可能闪烁）"
+		},
+		{
+			"source": "Clear on shrink",
+			"zh": "内容变短时清屏"
+		},
+		{
+			"source": "clear/exit",
+			"zh": "清空/退出"
+		},
+		{
+			"source": "Cloned to new session",
+			"zh": "已克隆到新会话"
+		},
+		{
+			"source": "Close active overlays before changing TUI mode",
+			"zh": "更改 TUI 模式前请先关闭活动浮层"
+		},
+		{
+			"source": "Cmd+click to open",
+			"zh": "Cmd+点击打开"
+		},
+		{
+			"source": "Collapse changelog",
+			"zh": "折叠更新日志"
+		},
+		{
+			"source": "Color theme for the interface",
+			"zh": "界面配色主题"
+		},
+		{
+			"source": "commands",
+			"zh": "命令"
+		},
+		{
+			"source": "Compacting context",
+			"zh": "正在压缩上下文"
+		},
+		{
+			"source": "Compaction cancelled",
+			"zh": "压缩已取消"
+		},
+		{
+			"source": "Compaction costs",
+			"zh": "压缩费用"
+		},
+		{
+			"source": "compaction failed",
+			"zh": "上下文压缩失败"
+		},
+		{
+			"source": "Completed compaction is missing from the session context",
+			"zh": "会话上下文中缺少已完成的压缩结果"
+		},
+		{
+			"source": "Configure provider authentication",
+			"zh": "配置服务商认证"
+		},
+		{
+			"source": "context edit",
+			"zh": "上下文编辑"
+		},
+		{
+			"source": "Context overflow detected,",
+			"zh": "检测到上下文溢出，"
+		},
+		{
+			"source": "Context overflow detected, ",
+			"zh": "检测到上下文溢出，"
+		},
+		{
+			"source": "Continue",
+			"zh": "继续"
+		},
+		{
+			"source": "Copied last agent message to clipboard",
+			"zh": "已复制最后一条助手消息到剪贴板"
+		},
+		{
+			"source": "Copied selected message to clipboard",
+			"zh": "已复制所选消息到剪贴板"
+		},
+		{
+			"source": "copy",
+			"zh": "复制",
+			"after": "label:"
+		},
+		{
+			"source": "Copy last agent message to clipboard",
+			"zh": "复制最后一条回复"
+		},
+		{
+			"source": "Copy selection or last assistant message",
+			"zh": "复制选中内容或最后一条回复"
+		},
+		{
+			"source": "Could not refresh ${result.errors.keys().next().value}; showing cached models.",
+			"zh": "无法刷新 ${result.errors.keys().next().value}；显示缓存的模型。"
+		},
+		{
+			"source": "Could not refresh model catalogs: ${error instanceof Error?error.message:String(error)}",
+			"zh": "无法刷新模型目录：${error instanceof Error ? error.message : String(error)}"
+		},
+		{
+			"source": "Create a new fork from a previous user message",
+			"zh": "从历史消息分叉新会话"
+		},
+		{
+			"source": "Creating gist...",
+			"zh": "正在创建 gist…"
+		},
+		{
+			"source": "Ctrl+click to open",
+			"zh": "Ctrl+点击打开"
+		},
+		{
+			"source": "Current model does not support thinking",
+			"zh": "当前模型不支持思考"
+		},
+		{
+			"source": "Custom summarization instructions",
+			"zh": "自定义摘要指令"
+		},
+		{
+			"source": "cycle",
+			"zh": "循环",
+			"after": "label:"
+		},
+		{
+			"source": "Cycle thinking level",
+			"zh": "切换思考强度"
+		},
+		{
+			"source": "Cycle to next model",
+			"zh": "切到下一个模型"
+		},
+		{
+			"source": "Cycle to previous model",
+			"zh": "切到上一个模型"
+		},
+		{
+			"source": "Dark theme",
+			"zh": "暗色主题"
+		},
+		{
+			"source": "Dark Theme",
+			"zh": "深色主题"
+		},
+		{
+			"source": "Default filter when opening /tree",
+			"zh": "打开 /tree 时的默认筛选"
+		},
+		{
+			"source": "Default project trust",
+			"zh": "默认项目信任"
+		},
+		{
+			"source": "Default thinking level per model",
+			"zh": "各模型默认思考级别"
+		},
+		{
+			"source": "Delete session",
+			"zh": "删除会话"
+		},
+		{
+			"source": "Delete session when query is empty",
+			"zh": "搜索为空时删除会话"
+		},
+		{
+			"source": "deletes the stored credentials",
+			"zh": "删除已保存的凭据"
+		},
+		{
+			"source": "Disable",
+			"zh": "禁用"
+		},
+		{
+			"source": "Disable in this project",
+			"zh": "在当前项目禁用"
+		},
+		{
+			"source": "Disable verbose printing at startup (header: keep only the startup header)",
+			"zh": "关闭启动时的详细输出（只保留启动头）"
+		},
+		{
+			"source": "Don't share",
+			"zh": "不分享"
+		},
+		{
+			"source": "Double-escape action",
+			"zh": "双击 Esc 行为"
+		},
+		{
+			"source": "Download model…",
+			"zh": "下载模型…"
+		},
+		{
+			"source": "Downloading model",
+			"zh": "正在下载模型"
+		},
+		{
+			"source": "drop files",
+			"zh": "拖放文件"
+		},
+		{
+			"source": "Duplicate the current session at the current position",
+			"zh": "复制当前会话到当前位置"
+		},
+		{
+			"source": "Edit tree label",
+			"zh": "编辑树标签"
+		},
+		{
+			"source": "Editor padding",
+			"zh": "输入框内边距"
+		},
+		{
+			"source": "Empty regex",
+			"zh": "空正则"
+		},
+		{
+			"source": "Enable",
+			"zh": "启用"
+		},
+		{
+			"source": "Enable all models",
+			"zh": "全部模型启用"
+		},
+		{
+			"source": "Enable in this project",
+			"zh": "在当前项目启用"
+		},
+		{
+			"source": "Enable or disable individual warnings",
+			"zh": "逐项开关各类警告"
+		},
+		{
+			"source": "Enable/disable models for Ctrl+P cycling",
+			"zh": "配置 Ctrl+P 循环的模型"
+		},
+		{
+			"source": "Enter while streaming queues steering messages. 'one-at-a-time': deliver one, wait for response. 'all': deliver all at once.",
+			"zh": "流式输出时按 Enter 会排队插话。one-at-a-time：逐条送达并等待回复；all：全部一次送达"
+		},
+		{
+			"source": "Exit when editor is empty",
+			"zh": "输入为空时退出"
+		},
+		{
+			"source": "Export as Zip",
+			"zh": "导出为 Zip"
+		},
+		{
+			"source": "Export session (HTML default, or specify path: .html/.jsonl)",
+			"zh": "导出会话（默认 HTML，可指定 .html/.jsonl）"
+		},
+		{
+			"source": "Exposure",
+			"zh": "曝光方式"
+		},
+		{
+			"source": "Failed to create session",
+			"zh": "创建会话失败"
+		},
+		{
+			"source": "Failed to fork session",
+			"zh": "分叉会话失败"
+		},
+		{
+			"source": "Failed to import session",
+			"zh": "导入会话失败"
+		},
+		{
+			"source": "Failed to load sessions: ${message}",
+			"zh": "加载会话失败：${message}"
+		},
+		{
+			"source": "Failed to parse gist ID from gh output",
+			"zh": "无法从 gh 输出中解析 gist ID"
+		},
+		{
+			"source": "Failed to resume session",
+			"zh": "恢复会话失败"
+		},
+		{
+			"source": "Failed to save API key for ${providerName}: ${errorMsg}",
+			"zh": "Failed 保存 API key for ${providerName}: ${errorMsg}"
+		},
+		{
+			"source": "Fallback behavior when no extension or saved trust decision decides project trust",
+			"zh": "没有任何扩展或已保存决定时的备用行为"
+		},
+		{
+			"source": "filters",
+			"zh": "筛选",
+			"after": "label:"
+		},
+		{
+			"source": "Fold tree branch or move up",
+			"zh": "收起分支 / 上移"
+		},
+		{
+			"source": "Follow-up mode",
+			"zh": "后续消息模式"
+		},
+		{
+			"source": "for commands",
+			"zh": "命令"
+		},
+		{
+			"source": "for external editor",
+			"zh": "外部编辑器"
+		},
+		{
+			"source": "Fork current session",
+			"zh": "分叉当前会话"
+		},
+		{
+			"source": "Fork from Message",
+			"zh": "从此消息分叉"
+		},
+		{
+			"source": "Forked to new session",
+			"zh": "已分叉到新会话"
+		},
+		{
+			"source": "Fullscreen copy on select",
+			"zh": "全屏选中即复制"
+		},
+		{
+			"source": "Fullscreen exit output",
+			"zh": "全屏退出输出"
+		},
+		{
+			"source": "Fullscreen layout is not initialized",
+			"zh": "全屏布局尚未初始化"
+		},
+		{
+			"source": "Fullscreen scrollbar",
+			"zh": "全屏滚动条"
+		},
+		{
+			"source": "Fullscreen wheel scrolling",
+			"zh": "全屏滚轮步长"
+		},
+		{
+			"source": "GitHub CLI (gh) is not installed. Install it from https://cli.github.com/",
+			"zh": "未安装 GitHub CLI (gh)，请从 https://cli.github.com/ 安装。"
+		},
+		{
+			"source": "GitHub CLI is not logged in. Run 'gh auth login' first.",
+			"zh": "GitHub CLI 未登录，请先运行 'gh auth login'。"
+		},
+		{
+			"source": "Global Resources",
+			"zh": "全局资源"
+		},
+		{
+			"source": "Hide thinking",
+			"zh": "隐藏思考"
+		},
+		{
+			"source": "Hide thinking blocks in assistant responses",
+			"zh": "隐藏回复中的思考块"
+		},
+		{
+			"source": "Horizontal padding for input editor (0-3)",
+			"zh": "输入框左右内边距（0-3）"
+		},
+		{
+			"source": "Horizontal padding for messages, tool output, and command output",
+			"zh": "消息 / 工具输出 / 命令输出的左右内边距"
+		},
+		{
+			"source": "HTTP idle timeout",
+			"zh": "HTTP 空闲超时"
+		},
+		{
+			"source": "Image width",
+			"zh": "图片宽度"
+		},
+		{
+			"source": "Import a JSONL session, preserving its ID and working directory",
+			"zh": "导入 JSONL 会话，保留 ID 与工作目录"
+		},
+		{
+			"source": "Import cancelled",
+			"zh": "导入已取消"
+		},
+		{
+			"source": "Import session",
+			"zh": "导入会话"
+		},
+		{
+			"source": "Include the session transcript?",
+			"zh": "是否包含会话记录？"
+		},
+		{
+			"source": "Installing ${source}...",
+			"zh": "正在安装 ${source}..."
+		},
+		{
+			"source": "Interface layout; regular mode uses the terminal's normal scrollback",
+			"zh": "界面布局；常规模式使用终端自身的滚动缓冲"
+		},
+		{
+			"source": "interrupt",
+			"zh": "中断"
+		},
+		{
+			"source": "Keyboard Shortcuts",
+			"zh": "键盘快捷键"
+		},
+		{
+			"source": "label",
+			"zh": "标签",
+			"after": "label:"
+		},
+		{
+			"source": "label time",
+			"zh": "标记时间"
+		},
+		{
+			"source": "Light theme",
+			"zh": "亮色主题"
+		},
+		{
+			"source": "Light Theme",
+			"zh": "浅色主题"
+		},
+		{
+			"source": "Light/dark detection requires terminal support.",
+			"zh": "浅色/深色检测需要终端支持。"
+		},
+		{
+			"source": "Lines per mouse-wheel event in fullscreen mode; 'auto' speeds up fast wheel spins where the terminal does not",
+			"zh": "全屏时每格滚轮滚动的行数；auto 会在终端不支持时加速"
+		},
+		{
+			"source": "Loading model",
+			"zh": "正在加载模型"
+		},
+		{
+			"source": "Log in to a provider or configure an API key first",
+			"zh": "请先登录提供商或配置 API Key"
+		},
+		{
+			"source": "Manage MCP servers: sign in, reconnect, enable or disable, and change exposure",
+			"zh": "管理 MCP 服务器：登录、重连、启停与暴露方式"
+		},
+		{
+			"source": "Manually compact the session context",
+			"zh": "手动压缩上下文"
+		},
+		{
+			"source": "Max visible items in autocomplete dropdown (3-20)",
+			"zh": "自动补全下拉最多显示条数（3-20）"
+		},
+		{
+			"source": "Maximum idle gap while waiting for HTTP headers or body chunks. Disable for local models that pause longer than five minutes.",
+			"zh": "等待响应头或响应体的最长空闲时间。本地模型停顿超过 5 分钟时可关闭"
+		},
+		{
+			"source": "Maximum reasoning",
+			"zh": "最大推理"
+		},
+		{
+			"source": "MCP servers",
+			"zh": "MCP 服务器"
+		},
+		{
+			"source": "Mermaid diagrams",
+			"zh": "Mermaid 图表"
+		},
+		{
+			"source": "Missing source: ${resolvedSource}",
+			"zh": "缺少源：${resolvedSource}"
+		},
+		{
+			"source": "Model catalogs refreshed.",
+			"zh": "模型目录已刷新。"
+		},
+		{
+			"source": "Model refresh timed out; showing cached models.",
+			"zh": "模型刷新超时；显示缓存的模型。"
+		},
+		{
+			"source": "Model scope: ${modelList}${cycleHint}",
+			"zh": "模型范围：${modelList}${cycleHint}"
+		},
+		{
+			"source": "Model selection saved to settings",
+			"zh": "模型选择已保存到设置"
+		},
+		{
+			"source": "Model unavailable",
+			"zh": "模型不可用"
+		},
+		{
+			"source": "more",
+			"zh": "更多"
+		},
+		{
+			"source": "move",
+			"zh": "移动",
+			"after": "label:"
+		},
+		{
+			"source": "Move model down in order",
+			"zh": "模型下移"
+		},
+		{
+			"source": "Move model up in order",
+			"zh": "模型上移"
+		},
+		{
+			"source": "Navigate session tree (switch branches)",
+			"zh": "浏览会话树（切换分支）"
+		},
+		{
+			"source": "Navigated to selected point",
+			"zh": "已跳转到所选位置"
+		},
+		{
+			"source": "Navigation cancelled",
+			"zh": "导航已取消"
+		},
+		{
+			"source": "Never trust",
+			"zh": "从不信任"
+		},
+		{
+			"source": "New version ${release2.version} is available. Run",
+			"zh": "新版本 ${release2.version} 可用。运行"
+		},
+		{
+			"source": "New version ${release2.version} is available. Run ",
+			"zh": "新版本 ${release2.version} 已可用，请运行 "
+		},
+		{
+			"source": "No",
+			"zh": "否"
+		},
+		{
+			"source": "No agent messages to copy yet.",
+			"zh": "还没有可复制的回复"
+		},
+		{
+			"source": "No API key providers available.",
+			"zh": "没有可用的 API Key 提供商。"
+		},
+		{
+			"source": "No changelog entries found.",
+			"zh": "未找到更新日志条目。"
+		},
+		{
+			"source": "No content to summarize",
+			"zh": "没有可摘要的内容"
+		},
+		{
+			"source": "No entries in session",
+			"zh": "会话中没有条目"
+		},
+		{
+			"source": "No login methods available.",
+			"zh": "没有可用的登录方式。"
+		},
+		{
+			"source": "No login providers available.",
+			"zh": "没有可用的登录提供商。"
+		},
+		{
+			"source": "No matching package found for ${source}",
+			"zh": "未找到匹配 ${source} 的包"
+		},
+		{
+			"source": "No matching package found for ${source}. Did you mean ${suggestion}?",
+			"zh": "未找到匹配 ${source} 的包。您是不是想找 ${suggestion}？"
+		},
+		{
+			"source": "No matching providers",
+			"zh": "没有匹配的提供商"
+		},
+		{
+			"source": "No messages to fork from",
+			"zh": "没有可分叉的消息"
+		},
+		{
+			"source": "No model selected.\n\n${getProviderLoginHelp()}\n\nThen use /model to select a model.",
+			"zh": "No model selected.\n\n${getProviderLoginHelp()}\n\nThen use /model 选择 a model."
+		},
+		{
+			"source": "No models available",
+			"zh": "没有可用模型"
+		},
+		{
+			"source": "No providers available",
+			"zh": "没有可用的提供商"
+		},
+		{
+			"source": "No providers logged in. Use /login first.",
+			"zh": "没有已登录的提供商，请先使用 /login。"
+		},
+		{
+			"source": "No queued messages to restore",
+			"zh": "没有可恢复的排队消息"
+		},
+		{
+			"source": "No reasoning",
+			"zh": "无推理"
+		},
+		{
+			"source": "No summary",
+			"zh": "不摘要"
+		},
+		{
+			"source": "not set",
+			"zh": "未设置"
+		},
+		{
+			"source": "Nothing to clone yet",
+			"zh": "暂无可克隆内容"
+		},
+		{
+			"source": "Notices",
+			"zh": "提示"
+		},
+		{
+			"source": "Notices about cache misses, cache warming, compaction costs and dropped reasoning",
+			"zh": "关于缓存未命中、缓存预热、压缩费用与推理丢失的提示"
+		},
+		{
+			"source": "off; streaming while the agent runs; idle also between runs while continuation stays profitable",
+			"zh": "关闭；仅在运行中；空闲时也持续（只要仍划算）"
+		},
+		{
+			"source": "Only one model available",
+			"zh": "只有一个可用模型"
+		},
+		{
+			"source": "Only one model in scope",
+			"zh": "范围内只有一个模型"
+		},
+		{
+			"source": "Only showing models from configured providers. Use /login to add providers.",
+			"zh": "仅显示已配置提供商的模型。使用 /login 添加提供商。"
+		},
+		{
+			"source": "Open external editor",
+			"zh": "打开外部编辑器"
+		},
+		{
+			"source": "Open model selector",
+			"zh": "打开模型选择"
+		},
+		{
+			"source": "Open session tree",
+			"zh": "打开会话树"
+		},
+		{
+			"source": "Open settings menu",
+			"zh": "打开设置"
+		},
+		{
+			"source": "opens the browser",
+			"zh": "打开浏览器"
+		},
+		{
+			"source": "Operation aborted",
+			"zh": "操作已中止"
+		},
+		{
+			"source": "Opt-in to anonymous usage data sharing?",
+			"zh": "是否选择分享匿名使用数据？"
+		},
+		{
+			"source": "Output padding",
+			"zh": "输出内边距"
+		},
+		{
+			"source": "Override the default thinking level for specific models. ${cycleThinkingKey} cycles in-session.",
+			"zh": "为特定模型覆盖默认思考级别。${cycleThinkingKey} 在会话内循环切换。"
+		},
+		{
+			"source": "Package updates are available. Run",
+			"zh": "有可用的包更新。运行"
+		},
+		{
+			"source": "Package updates are available. Run ",
+			"zh": "有扩展包更新可用，请运行 "
+		},
+		{
+			"source": "page",
+			"zh": "翻页",
+			"after": "label:"
+		},
+		{
+			"source": "Paste files on macOS, images, or text from clipboard",
+			"zh": "粘贴剪贴板内容（macOS 支持文件）"
+		},
+		{
+			"source": "Path does not exist: ${resolved}",
+			"zh": "路径不存在：${resolved}"
+		},
+		{
+			"source": "Per-Model Thinking Level",
+			"zh": "各模型的思考强度"
+		},
+		{
+			"source": "Pi can explain its own features and look up its docs. Ask it how to use or extend Pi.",
+			"zh": "Pi 能解释自身功能并查阅自己的文档。可以问它如何使用或扩展 Pi。"
+		},
+		{
+			"source": "Pi Coding Agent Theme",
+			"zh": "Pi Coding Agent 主题"
+		},
+		{
+			"source": "pi has joined Earendil",
+			"zh": "pi 已加入 Earendil"
+		},
+		{
+			"source": "Pi session",
+			"zh": "Pi 会话"
+		},
+		{
+			"source": "Preferred inline image width in terminal cells",
+			"zh": "终端内嵌图片的首选宽度（按字符格）"
+		},
+		{
+			"source": "Preferred transport for providers that support multiple transports",
+			"zh": "支持多种传输的服务商优先使用的传输"
+		},
+		{
+			"source": "Press ${keyText(\"app.tools.expand\")} to show full startup help${showDetails?\" and loaded resources\":\"\"}.",
+			"zh": "按 ${keyText(\"app.tools.expand\")} 查看完整启动帮助${showDetails?\"与已加载资源\":\"\"}。"
+		},
+		{
+			"source": "Press ctrl+o to show full startup help${showDetails?\" and loaded resources\":\"\"}.",
+			"zh": "按 ctrl+o 查看完整启动帮助${showDetails?\"与已加载资源\":\"\"}。"
+		},
+		{
+			"source": "Prevent images from being sent to LLM providers",
+			"zh": "不把图片发送给模型"
+		},
+		{
+			"source": "Print the transcript or only a session resume hint when exiting fullscreen mode",
+			"zh": "退出全屏时打印完整记录，或只打印续聊提示"
+		},
+		{
+			"source": "Project is not trusted; refusing to access project package storage",
+			"zh": "项目未受信任；拒绝访问项目包存储"
+		},
+		{
+			"source": "Project Local Resources",
+			"zh": "项目本地资源"
+		},
+		{
+			"source": "Prompt template path does not exist",
+			"zh": "提示模板路径不存在"
+		},
+		{
+			"source": "Queue follow-up message",
+			"zh": "排队后续消息"
+		},
+		{
+			"source": "Queued message for after compaction",
+			"zh": "压缩后排队的消息"
+		},
+		{
+			"source": "Quiet startup",
+			"zh": "静默启动"
+		},
+		{
+			"source": "Quit ${APP_NAME}",
+			"zh": "退出 ${APP_NAME}"
+		},
+		{
+			"source": "R${formatTokens(usageTotals.cacheRead)}",
+			"zh": "缓存${formatTokens(usageTotals.cacheRead)}"
+		},
+		{
+			"source": "Read the blog post:",
+			"zh": "阅读博客文章："
+		},
+		{
+			"source": "Reasoning drops",
+			"zh": "推理项丢失"
+		},
+		{
+			"source": "Reconnect",
+			"zh": "重新连接"
+		},
+		{
+			"source": "Refreshing ${sourceStr}...",
+			"zh": "正在刷新 ${sourceStr}..."
+		},
+		{
+			"source": "Refreshing model catalogs…",
+			"zh": "正在刷新模型目录…"
+		},
+		{
+			"source": "Refusing to use path outside package install root: ${resolvedPath}",
+			"zh": "拒绝使用包安装根目录之外的路径：${resolvedPath}"
+		},
+		{
+			"source": "Register skills as /skill:name commands",
+			"zh": "把技能注册为 /skill:名字 命令"
+		},
+		{
+			"source": "Reload keybindings, extensions, skills, prompts, themes, and context files",
+			"zh": "重新加载快捷键、扩展、技能、提示、主题与上下文文件"
+		},
+		{
+			"source": "Reloaded keybindings, extensions, skills, prompts, themes, and context files",
+			"zh": "已重新加载键位、扩展、技能、提示词、主题与上下文文件"
+		},
+		{
+			"source": "Reloading keybindings, extensions, skills, prompts, themes, and context files...",
+			"zh": "正在重新加载键位、扩展、技能、提示词、主题与上下文文件…"
+		},
+		{
+			"source": "Remove provider authentication",
+			"zh": "移除服务商认证"
+		},
+		{
+			"source": "Removing ${source}...",
+			"zh": "正在移除 ${source}..."
+		},
+		{
+			"source": "Rename session",
+			"zh": "重命名会话"
+		},
+		{
+			"source": "Rename Session",
+			"zh": "重命名会话"
+		},
+		{
+			"source": "Render images inline in terminal",
+			"zh": "在终端内直接渲染图片"
+		},
+		{
+			"source": "Render Mermaid code blocks as Unicode diagrams",
+			"zh": "把 Mermaid 代码块渲染成 Unicode 图"
+		},
+		{
+			"source": "Report a bug",
+			"zh": "报告缺陷"
+		},
+		{
+			"source": "Report a bug to the Pi developers",
+			"zh": "向 Pi 开发者报告问题"
+		},
+		{
+			"source": "Resize large images to 2000x2000 max for better model compatibility",
+			"zh": "把大图缩到 2000x2000 以内以提升模型兼容性"
+		},
+		{
+			"source": "Response was truncated before completion.",
+			"zh": "回复在完成前被截断。"
+		},
+		{
+			"source": "Restore queued messages",
+			"zh": "取回排队消息"
+		},
+		{
+			"source": "Resume a session",
+			"zh": "继续某个会话"
+		},
+		{
+			"source": "Resume another session",
+			"zh": "继续其它会话"
+		},
+		{
+			"source": "Resume cancelled",
+			"zh": "恢复已取消"
+		},
+		{
+			"source": "Resumed session",
+			"zh": "已恢复会话"
+		},
+		{
+			"source": "Retrying (${attempt}/${maxAttempts}) in ${seconds}s... (${keyText(\"app.interrupt\")} to cancel)",
+			"zh": "重试中 (${attempt}/${maxAttempts})，${seconds} 秒后… (${keyText(\"app.interrupt\")} 取消)"
+		},
+		{
+			"source": "Running... (${keyText(\"app.interrupt\")} to cancel)",
+			"zh": "运行中… (${keyText(\"app.interrupt\")} 取消)"
+		},
+		{
+			"source": "save and go back",
+			"zh": "保存并返回"
+		},
+		{
+			"source": "Save and go back",
+			"zh": "保存并返回"
+		},
+		{
+			"source": "Save model selection",
+			"zh": "保存模型选择"
+		},
+		{
+			"source": "Save project trust decision for future sessions",
+			"zh": "保存项目信任设置"
+		},
+		{
+			"source": "Save thinking level",
+			"zh": "保存思考强度"
+		},
+		{
+			"source": "Scrollbar behavior in fullscreen mode; has no effect in regular mode",
+			"zh": "全屏模式下的滚动条行为；常规模式无效"
+		},
+		{
+			"source": "Select a model to configure",
+			"zh": "选择要配置的模型"
+		},
+		{
+			"source": "Select a theme, or choose automatic to follow terminal appearance.",
+			"zh": "选择主题，或选择 Automatic 跟随终端外观。"
+		},
+		{
+			"source": "Select a user message to copy the active path up to that point into a new session",
+			"zh": "选择一条用户消息，把截取到该处的活动路径复制到新会话"
+		},
+		{
+			"source": "Select default thinking level for this model",
+			"zh": "为此模型选择默认思考级别"
+		},
+		{
+			"source": "Select model (opens selector UI)",
+			"zh": "选择模型"
+		},
+		{
+			"source": "Select provider to configure:",
+			"zh": "选择要配置的提供商："
+		},
+		{
+			"source": "Select provider to logout:",
+			"zh": "选择要登出的提供商："
+		},
+		{
+			"source": "Select the theme to use for dark terminal appearance",
+			"zh": "选择深色终端外观使用的主题"
+		},
+		{
+			"source": "Select the theme to use for light terminal appearance",
+			"zh": "选择浅色终端外观使用的主题"
+		},
+		{
+			"source": "Selected entry has no text to copy",
+			"zh": "选中的条目没有可复制的文本"
+		},
+		{
+			"source": "Servers that could not be listed",
+			"zh": "无法列出的服务器"
+		},
+		{
+			"source": "Session deleted",
+			"zh": "会话已删除"
+		},
+		{
+			"source": "Session moved to trash",
+			"zh": "会话已移到回收站"
+		},
+		{
+			"source": "Session share destination",
+			"zh": "会话分享目标"
+		},
+		{
+			"source": "Session-only. ${keyDisplayText(\"app.models.save\")} to save to settings.",
+			"zh": "Session-only. ${keyDisplayText(\"app.models.save\")} 保存 to settings."
+		},
+		{
+			"source": "Set session display name",
+			"zh": "设置会话名称"
+		},
+		{
+			"source": "Set thinking level",
+			"zh": "设置思考强度"
+		},
+		{
+			"source": "Share anonymous usage data",
+			"zh": "分享匿名使用数据"
+		},
+		{
+			"source": "Share cancelled",
+			"zh": "分享已取消"
+		},
+		{
+			"source": "Share session via a Radius artifact or a GitHub gist",
+			"zh": "分享会话（Radius artifact 或 GitHub gist）"
+		},
+		{
+			"source": "Show a notice when a provider drops reasoning items from a request",
+			"zh": "服务商丢弃推理项时提示"
+		},
+		{
+			"source": "Show a notice when a response re-bills a significant part of the prompt cache",
+			"zh": "响应重新计费大量提示缓存时提示"
+		},
+		{
+			"source": "Show all keyboard shortcuts",
+			"zh": "查看全部快捷键"
+		},
+		{
+			"source": "Show changelog entries",
+			"zh": "查看更新日志"
+		},
+		{
+			"source": "Show condensed changelog after updates",
+			"zh": "更新后只显示简短的更新日志"
+		},
+		{
+			"source": "Show hardware cursor",
+			"zh": "显示硬件光标"
+		},
+		{
+			"source": "Show images",
+			"zh": "显示图片"
+		},
+		{
+			"source": "Show OSC 9;4 progress indicators in the terminal tab bar",
+			"zh": "在终端标签栏显示 OSC 9;4 进度指示"
+		},
+		{
+			"source": "Show session info and stats",
+			"zh": "会话信息与统计"
+		},
+		{
+			"source": "Show the cost of cache warming requests",
+			"zh": "显示缓存预热请求的费用"
+		},
+		{
+			"source": "Show the cost of compactions and branch summaries",
+			"zh": "显示上下文压缩与分支摘要的费用"
+		},
+		{
+			"source": "Sign in",
+			"zh": "登录"
+		},
+		{
+			"source": "Sign in with an account",
+			"zh": "使用账号登录"
+		},
+		{
+			"source": "Sign in with an API key",
+			"zh": "使用 API Key 登录"
+		},
+		{
+			"source": "Sign out",
+			"zh": "登出"
+		},
+		{
+			"source": "Skill commands",
+			"zh": "技能命令"
+		},
+		{
+			"source": "skill path does not exist",
+			"zh": "技能路径不存在"
+		},
+		{
+			"source": "Skill path does not exist",
+			"zh": "技能路径不存在"
+		},
+		{
+			"source": "skill path is not a markdown file",
+			"zh": "技能路径不是 Markdown 文件"
+		},
+		{
+			"source": "skip setup",
+			"zh": "跳过设置"
+		},
+		{
+			"source": "Start a new session",
+			"zh": "新建会话"
+		},
+		{
+			"source": "Startup is still in progress",
+			"zh": "启动仍在进行中"
+		},
+		{
+			"source": "Steering mode",
+			"zh": "插话模式"
+		},
+		{
+			"source": "Summarize branch?",
+			"zh": "要摘要分支吗？"
+		},
+		{
+			"source": "Summarize with custom prompt",
+			"zh": "用自定义提示词摘要"
+		},
+		{
+			"source": "Summarizing branch... (${keyText(\"app.interrupt\")} to cancel)",
+			"zh": "正在总结分支… (${keyText(\"app.interrupt\")} 取消)"
+		},
+		{
+			"source": "Suspend to background",
+			"zh": "挂起到后台"
+		},
+		{
+			"source": "Suspend to background is not supported on Windows",
+			"zh": "Windows 不支持后台挂起"
+		},
+		{
+			"source": "switch mode",
+			"zh": "切换模式"
+		},
+		{
+			"source": "Switch to one theme for light and dark",
+			"zh": "亮色/暗色使用同一个主题"
+		},
+		{
+			"source": "switch to single theme",
+			"zh": "切换为单一主题"
+		},
+		{
+			"source": "Terminal progress",
+			"zh": "终端进度"
+		},
+		{
+			"source": "Theme",
+			"zh": "主题"
+		},
+		{
+			"source": "Theme created from your terminal's colors",
+			"zh": "由终端配色生成的主题"
+		},
+		{
+			"source": "theme path does not exist",
+			"zh": "主题路径不存在"
+		},
+		{
+			"source": "Theme path does not exist",
+			"zh": "主题路径不存在"
+		},
+		{
+			"source": "theme path is not a json file",
+			"zh": "主题路径不是 JSON 文件"
+		},
+		{
+			"source": "Theme to use in automatic mode when the terminal is dark",
+			"zh": "终端为暗色时自动使用的主题"
+		},
+		{
+			"source": "Theme to use in automatic mode when the terminal is light",
+			"zh": "终端为亮色时自动使用的主题"
+		},
+		{
+			"source": "Thinking Level",
+			"zh": "思考级别"
+		},
+		{
+			"source": "Thinking Level for ${m?modelDisplayLabel(m):ctx.model}",
+			"zh": "模型 ${m ? modelDisplayLabel(m) : ctx.model} 的思考级别"
+		},
+		{
+			"source": "This project is not trusted. Project ${CONFIG_DIR_NAME} resources and packages are ignored. Use /trust to save a trust decision, then restart pi.",
+			"zh": "This project is not trusted. Project ${CONFIG_DIR_NAME} resources and packages are ignored. Use /trust 保存 a trust decision, then restart pi."
+		},
+		{
+			"source": "tmux extended-keys is off. Modified Enter keys may not work. Add `set -g extended-keys on` to ~/.tmux.conf and restart tmux.",
+			"zh": "tmux 的 extended-keys 已关闭，修改过的 Enter 键可能无效。请在 ~/.tmux.conf 中添加 `set -g extended-keys on` 并重启 tmux。"
+		},
+		{
+			"source": "tmux extended-keys-format is xterm. Pi works best with csi-u. Add `set -g extended-keys-format csi-u` to ~/.tmux.conf and restart tmux.",
+			"zh": "tmux 的 extended-keys-format 为 xterm，Pi 在 csi-u 下表现最佳。请在 ~/.tmux.conf 中添加 `set -g extended-keys-format csi-u` 并重启 tmux。"
+		},
+		{
+			"source": "to attach",
+			"zh": "附加"
+		},
+		{
+			"source": "to cancel",
+			"zh": "取消"
+		},
+		{
+			"source": "to clear",
+			"zh": "清空"
+		},
+		{
+			"source": "to close",
+			"zh": "关闭"
+		},
+		{
+			"source": "to collapse",
+			"zh": "收起"
+		},
+		{
+			"source": "to copy",
+			"zh": "复制"
+		},
+		{
+			"source": "to copy code",
+			"zh": "复制代码"
+		},
+		{
+			"source": "to cycle models",
+			"zh": "切换模型"
+		},
+		{
+			"source": "to cycle thinking level",
+			"zh": "切换思考强度"
+		},
+		{
+			"source": "to delete to end",
+			"zh": "删到行尾"
+		},
+		{
+			"source": "to edit all queued messages",
+			"zh": "编辑所有排队消息"
+		},
+		{
+			"source": "to exit",
+			"zh": "退出"
+		},
+		{
+			"source": "to expand",
+			"zh": "展开"
+		},
+		{
+			"source": "to expand thinking",
+			"zh": "展开思考"
+		},
+		{
+			"source": "to expand tools",
+			"zh": "展开工具输出"
+		},
+		{
+			"source": "to go back",
+			"zh": "返回"
+		},
+		{
+			"source": "to interrupt",
+			"zh": "中断"
+		},
+		{
+			"source": "to open browser",
+			"zh": "打开浏览器"
+		},
+		{
+			"source": "to queue follow-up",
+			"zh": "排队后续消息"
+		},
+		{
+			"source": "to run bash",
+			"zh": "运行命令"
+		},
+		{
+			"source": "to select",
+			"zh": "选择"
+		},
+		{
+			"source": "to select model",
+			"zh": "选择模型"
+		},
+		{
+			"source": "to submit",
+			"zh": "提交"
+		},
+		{
+			"source": "to suspend",
+			"zh": "挂起"
+		},
+		{
+			"source": "Toggle all models for provider",
+			"zh": "切换该服务商全部模型"
+		},
+		{
+			"source": "Toggle named session filter",
+			"zh": "切换已命名会话筛选"
+		},
+		{
+			"source": "Toggle session path display",
+			"zh": "切换会话路径显示"
+		},
+		{
+			"source": "Toggle session sort mode",
+			"zh": "切换会话排序"
+		},
+		{
+			"source": "Toggle thinking blocks",
+			"zh": "展开/收起思考块"
+		},
+		{
+			"source": "Toggle tool output",
+			"zh": "展开/收起工具输出"
+		},
+		{
+			"source": "Toggle tree label timestamps",
+			"zh": "切换标签时间戳"
+		},
+		{
+			"source": "Transport",
+			"zh": "传输方式"
+		},
+		{
+			"source": "trash: ${parts.join(\" · \").slice(0,200)}",
+			"zh": "回收站：${parts.join(\" · \").slice(0, 200)}"
+		},
+		{
+			"source": "Tree filter mode",
+			"zh": "会话树筛选"
+		},
+		{
+			"source": "Tree filter: cycle backward",
+			"zh": "树筛选：上一个"
+		},
+		{
+			"source": "Tree filter: cycle forward",
+			"zh": "树筛选：下一个"
+		},
+		{
+			"source": "Tree filter: default view",
+			"zh": "树筛选：默认"
+		},
+		{
+			"source": "Tree filter: hide tool results",
+			"zh": "树筛选：隐藏工具结果"
+		},
+		{
+			"source": "Tree filter: labeled entries only",
+			"zh": "树筛选：只看有标签"
+		},
+		{
+			"source": "Tree filter: show all entries",
+			"zh": "树筛选：全部条目"
+		},
+		{
+			"source": "Tree filter: user messages only",
+			"zh": "树筛选：只看用户消息"
+		},
+		{
+			"source": "TUI mode",
+			"zh": "TUI 模式"
+		},
+		{
+			"source": "Type to search:",
+			"zh": "输入以搜索："
+		},
+		{
+			"source": "Unfold tree branch or move down",
+			"zh": "展开分支 / 下移"
+		},
+		{
+			"source": "Unknown error",
+			"zh": "未知错误"
+		},
+		{
+			"source": "Unknown error occurred",
+			"zh": "发生未知错误"
+		},
+		{
+			"source": "Updating ${entry.source}...",
+			"zh": "正在更新 ${entry.source}..."
+		},
+		{
+			"source": "Updating ${scope} npm packages...",
+			"zh": "正在更新 ${scope} 的 npm 包..."
+		},
+		{
+			"source": "Updating ${sources[0].source}...",
+			"zh": "正在更新 ${sources[0].source}..."
+		},
+		{
+			"source": "Upload failed",
+			"zh": "上传失败"
+		},
+		{
+			"source": "Upload Report",
+			"zh": "上传报告"
+		},
+		{
+			"source": "Uploading bug report...",
+			"zh": "正在上传缺陷报告…"
+		},
+		{
+			"source": "Uploading bug reports requires online mode. Use Export as Zip instead.",
+			"zh": "上传缺陷报告需要在线模式，请改用「导出为 Zip」。"
+		},
+		{
+			"source": "Uploading to Radius...",
+			"zh": "正在上传到 Radius…"
+		},
+		{
+			"source": "Use separate themes for light and dark terminal appearance",
+			"zh": "为浅色和深色终端分别使用主题"
+		},
+		{
+			"source": "Use the terminal cursor instead of Pi's drawn cursor",
+			"zh": "使用终端光标代替 Pi 绘制的光标"
+		},
+		{
+			"source": "user: ",
+			"zh": "用户："
+		},
+		{
+			"source": "W${formatTokens(usageTotals.cacheWrite)}",
+			"zh": "写入${formatTokens(usageTotals.cacheWrite)}"
+		},
+		{
+			"source": "Wait for compaction to finish before reloading.",
+			"zh": "请等压缩完成后再重新加载。"
+		},
+		{
+			"source": "Wait for the current compaction or tree navigation to finish before navigating the session tree.",
+			"zh": "请等当前压缩或会话树导航完成后再导航会话树。"
+		},
+		{
+			"source": "Wait for the current response to finish before reloading.",
+			"zh": "请等当前回复结束后再重新加载。"
+		},
+		{
+			"source": "Waiting for authentication...",
+			"zh": "等待认证…"
+		},
+		{
+			"source": "Warn when Anthropic subscription auth may use paid extra usage",
+			"zh": "当 Anthropic 订阅认证可能产生付费额外用量时警告"
+		},
+		{
+			"source": "Warning: ${warningMessage}",
+			"zh": "警告：${warningMessage}"
+		},
+		{
+			"source": "Warnings",
+			"zh": "警告"
+		},
+		{
+			"source": "Welcome to ${APP_NAME}, the minimal coding agent.",
+			"zh": "欢迎使用 ${APP_NAME}，极简编码助手。"
+		},
+		{
+			"source": "What's New",
+			"zh": "新功能"
+		},
+		{
+			"source": "Where to upload sessions with /share (auto prefers Radius when authenticated, otherwise GitHub Gist)",
+			"zh": "/share 上传位置（已登录优先 Radius，否则 GitHub Gist）"
+		},
+		{
+			"source": "Yes",
+			"zh": "是"
+		},
+		{
+			"source": "Yes, generate a summary",
+			"zh": "是，生成摘要"
+		},
+		{
+			"source": "Yes, include the transcript",
+			"zh": "是，包含记录"
+		},
+		{
+			"source": "You can also use an AWS profile, IAM keys, or role-based credentials.",
+			"zh": "你也可以使用 AWS 配置文件、IAM 密钥或基于角色的凭据。"
+		}
+	]
+}

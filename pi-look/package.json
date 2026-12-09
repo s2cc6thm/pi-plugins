@@ -1,0 +1,12 @@
+{
+	"name": "pi-look",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Pi 启动页美化：彩色 logo + 名称版本 / 模型服务商 / 当前目录三行",
+	"pi": {
+		"extensions": [
+			"./index.ts"
+		]
+	}
+}

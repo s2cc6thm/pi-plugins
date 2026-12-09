@@ -1,0 +1,11 @@
+{
+	"name": "@juicesharp/rpiv-i18n",
+	"version": "0.0.0-pi-cn",
+	"description": "pi-cn shim: serves bundled Chinese strings instead of the upstream i18n SDK",
+	"type": "module",
+	"main": "./index.mjs",
+	"exports": {
+		".": "./index.mjs",
+		"./loader": "./loader.mjs"
+	}
+}
