@@ -4,6 +4,7 @@ import { uuidv7 } from "@earendil-works/pi-ai";
 import type { AgentMessage } from "@earendil-works/pi-agent-core";
 import type { Message } from "@earendil-works/pi-ai";
 import type { ExtensionAPI, ExtensionContext, SessionEntry, Theme } from "@earendil-works/pi-coding-agent";
+import { type AnswerAttempt, emptyAnswerNotice, shouldRetryEmptyAnswer } from "./btw-answer.ts";
 import { convertToLlm, getAgentDir, getMarkdownTheme } from "@earendil-works/pi-coding-agent";
 import type {
 	Component,
@@ -26,6 +27,7 @@ const SIDE_QUESTION_SYSTEM_PROMPT = [
 ].join("\n");
 
 const MAX_ANSWER_TOKENS = 1500;
+const RETRY_ANSWER_TOKENS = 6000;
 const MAX_BOX_WIDTH = 96;
 const MIN_BOX_WIDTH = 40;
 const MIN_BODY_ROWS = 4;
@@ -43,6 +45,7 @@ interface Turn {
 	answer: string;
 	failure: string;
 	status: TurnStatus;
+	retrying: boolean;
 }
 
 interface StoredTurn {
@@ -185,6 +188,7 @@ function loadHistory(file: string): Turn[] {
 			answer: candidate.answer,
 			failure: typeof candidate.failure === "string" ? candidate.failure : "",
 			status: candidate.status === "error" ? "error" : "done",
+			retrying: false,
 		});
 	}
 	return turns;
@@ -366,7 +370,7 @@ class SideQuestionOverlay implements Component, Focusable {
 			return;
 		}
 
-		const turn: Turn = { question: text, answer: "", failure: "", status: "streaming" };
+		const turn: Turn = { question: text, answer: "", failure: "", status: "streaming", retrying: false };
 		this.turns.push(turn);
 		this.input.setValue("");
 		this.followEnd = true;
@@ -374,7 +378,7 @@ class SideQuestionOverlay implements Component, Focusable {
 		void this.runTurn(turn);
 	}
 
-	private async runTurn(turn: Turn): Promise<void> {
+	private buildMessages(turn: Turn): Message[] {
 		const index = this.turns.indexOf(turn);
 		const messages: Message[] = [...this.deps.context];
 		for (const previous of this.turns.slice(0, index)) {
@@ -385,9 +389,18 @@ class SideQuestionOverlay implements Component, Focusable {
 			messages.push(answerMessage(this.deps.model, previous.answer));
 		}
 		messages.push(questionMessage(turn.question));
+		return messages;
+	}
 
+	private async streamAnswer(
+		turn: Turn,
+		messages: Message[],
+		budget: number,
+	): Promise<AnswerAttempt | undefined> {
 		const controller = new AbortController();
 		this.abortController = controller;
+		let reasoningSeen = false;
+		let stopReason = "pending";
 		try {
 			const stream = this.deps.modelRegistry.streamSimple(
 				this.deps.model,
@@ -395,7 +408,7 @@ class SideQuestionOverlay implements Component, Focusable {
 				{
 					signal: controller.signal,
 					cacheRetention: "none",
-					maxTokens: MAX_ANSWER_TOKENS,
+					maxTokens: budget,
 					disableContinuation: true,
 					sessionId: uuidv7(),
 				},
@@ -403,39 +416,70 @@ class SideQuestionOverlay implements Component, Focusable {
 
 			for await (const event of stream) {
 				if (this.disposed) {
-					return;
+					return undefined;
 				}
 				if (event.type === "text_delta") {
 					turn.answer += event.delta;
 					this.ui.requestRender();
+				} else if (event.type === "thinking_delta") {
+					reasoningSeen = true;
+					this.ui.requestRender();
+				} else if (event.type === "done") {
+					stopReason = event.reason;
+					reasoningSeen = reasoningSeen || (event.message.usage.reasoning ?? 0) > 0;
 				} else if (event.type === "error") {
 					turn.status = "error";
 					turn.failure =
 						event.reason === "aborted"
 							? "Request aborted."
 							: (event.error.errorMessage ?? "The model request failed.");
-					this.persist();
-					this.ui.requestRender();
-					return;
+					return undefined;
 				}
 			}
 
-			if (turn.status === "streaming") {
-				turn.status = "done";
-			}
-			this.persist();
+			return { answerChars: turn.answer.length, stopReason, reasoningSeen };
 		} catch (error) {
 			if (this.disposed) {
-				return;
+				return undefined;
 			}
 			turn.status = "error";
 			turn.failure = error instanceof Error ? error.message : String(error);
-			this.persist();
+			return undefined;
 		} finally {
 			this.abortController = undefined;
-			if (!this.disposed) {
-				this.ui.requestRender();
+		}
+	}
+
+	private async runTurn(turn: Turn): Promise<void> {
+		const messages = this.buildMessages(turn);
+		let attempt = await this.streamAnswer(turn, messages, MAX_ANSWER_TOKENS);
+		if (this.disposed) {
+			return;
+		}
+
+		if (attempt && shouldRetryEmptyAnswer(attempt)) {
+			turn.retrying = true;
+			this.ui.requestRender();
+			const retried = await this.streamAnswer(turn, messages, RETRY_ANSWER_TOKENS);
+			turn.retrying = false;
+			if (this.disposed) {
+				return;
 			}
+			if (retried && retried.answerChars === 0 && turn.status === "streaming") {
+				turn.status = "error";
+				turn.failure = emptyAnswerNotice(retried, RETRY_ANSWER_TOKENS);
+			}
+		} else if (attempt && attempt.answerChars === 0 && turn.status === "streaming") {
+			turn.status = "error";
+			turn.failure = emptyAnswerNotice(attempt, MAX_ANSWER_TOKENS);
+		}
+
+		if (turn.status === "streaming") {
+			turn.status = "done";
+		}
+		this.persist();
+		if (!this.disposed) {
+			this.ui.requestRender();
 		}
 	}
 
@@ -542,9 +586,7 @@ class SideQuestionOverlay implements Component, Focusable {
 			this.markdown.setText(turn.answer + cursor);
 			lines.push(...this.markdown.render(innerWidth));
 		} else if (turn.status === "streaming") {
-			lines.push(this.theme.fg("muted", "Thinking…"));
-		} else if (turn.status === "done") {
-			lines.push(this.theme.fg("muted", "The model returned an empty answer."));
+			lines.push(this.theme.fg("muted", turn.retrying ? "Thinking used the whole budget; asking again with a larger one…" : "Thinking…"));
 		}
 
 		if (turn.status === "error") {

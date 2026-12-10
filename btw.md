@@ -68,7 +68,7 @@ Windows 放到 `%USERPROFILE%\.pi\agent\extensions\btw.ts`。然后重启 pi，�
 | --- | --- | --- |
 | system | 固定的只读提示 | 明确告诉模型没有工具、文件、shell，不能声称查过东西；并说明历史问答属于同一个侧信道对话 |
 | messages | 当前会话（含 compaction 摘要）+ 本面板之前的问答 + 这一次的问题 | 问题要基于真实上下文回答，追问要能接上前面的话 |
-| maxTokens | 1500 | 侧信道问答，一屏之内够用 |
+| maxTokens | 1500 | 侧信道问答，一屏之内够用；如果模型把所有额度用在思考上导致没有正文，会自动用 6000 重试一次 |
 | sessionId | 每次一个新的 `uuidv7()` | opencode 系 provider 只在带 `x-opencode-session` 头时接受请求，这个头由 `sessionId` 决定；用一次性 ID 就不把侧信道问答挂到真实会话的服务端状态上 |
 | cacheRetention | `none` | 不复用主会话的 prompt 缓存，也不因这次请求改写它 |
 | disableContinuation | `true` | 不让服务端把这次请求续写成对话 |
@@ -88,6 +88,7 @@ Windows 放到 `%USERPROFILE%\.pi\agent\extensions\btw.ts`。然后重启 pi，�
 - 只在 TUI 模式下工作，`-p` / `--mode rpc` 下命令不可用，会给出提示。
 - 必须已经选中模型，否则同样只提示不弹窗。
 - 鼠标事件只在全屏渲染器里存在（`tuiMode: "fullscreen"`，也就是新版的默认滚动模式）；常规模式下滚轮和拖动不可用，键盘滚动照常。
+- 模型返回空正文时（常见于不支持关闭思考的模型把 1500 token 全用在 reasoning 上），面板会说明原因；这类回答会以错误条目留在本地历史里。
 - 历史是明文 JSON，内容来自会话本身；共用机器时注意 `~/.pi/agent/btw/` 的权限。
 - 如果 provider 不接受没有 session 头的请求（opencode / opencode-go），必须保留 `sessionId: uuidv7()` 那一行，否则会直接返回 `MissingSessionID`。
 
